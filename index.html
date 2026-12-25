@@ -1,23 +1,97 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Afonso Quinaz — Games</title><meta name="description" content="Mobile games by Afonso Quinaz: Kickoff Legends and DEADGRID.">
+<title>Afonso Quinaz — Games</title>
+<meta name="description" content="Mobile games by Afonso Quinaz: DEADGRID, Clean The Map, Protect the Sandcastle, Undead Ends and Kickoff Legends.">
+<meta name="theme-color" content="#1b1d22">
+<meta property="og:title" content="Afonso Quinaz — Games"><meta property="og:type" content="website">
+<meta property="og:url" content="https://afonsoquinaz.github.io/">
+<meta property="og:description" content="Independent mobile games, out now on the App Store.">
+<meta property="og:image" content="https://afonsoquinaz.github.io/games/sandcastle-large.jpg">
+<link rel="icon" href="deadgrid.png">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
-body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: linear-gradient(135deg, #0e1216, #1d2530); color: #eef1f4; min-height: 100vh; padding: 24px; line-height: 1.55; }
-.wrap { max-width: 760px; margin: 0 auto; }
-h1 { font-size: 2em; margin: 12px 0 4px; } .sub { color: #9aa7b4; margin-bottom: 26px; }
-.game { display: flex; gap: 18px; align-items: center; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 18px; margin-bottom: 16px; }
-.game img { width: 84px; height: 84px; border-radius: 20px; flex: none; }
-.game > div { min-width: 0; }
-.game h2 { font-size: 1.25em; } .game p { color: #b6c1cc; font-size: .95em; margin: 2px 0 8px; }
-a { color: #8cd94a; text-decoration: none; font-weight: 700; margin-right: 14px; display: inline-block; } a:hover { text-decoration: underline; }
-footer { color: #7d8a97; font-size: .85em; text-align: center; margin-top: 30px; }
+:root { --bg: #1b1d22; --ink: #f6f4ef; --soft: #c6c8ce; --edge: rgba(255, 255, 255, .14); color-scheme: dark; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+.wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+header { padding: 44px 0 32px; }
+h1 { font-size: clamp(2.1rem, 1.5rem + 3vw, 3.5rem); line-height: 1.08; letter-spacing: -.025em; text-wrap: balance; }
+header p { color: var(--soft); font-size: 1.125rem; margin-top: 10px; }
+.games { list-style: none; }
+.game { display: flex; flex-direction: column; padding-bottom: 52px; }
+.shot { order: -1; display: block; width: 100%; height: auto; border-radius: 20px; margin-bottom: 20px; }
+.name { display: flex; gap: 14px; align-items: center; margin-bottom: 12px; }
+.name img { width: 56px; height: 56px; border-radius: 13px; flex: none; }
+h2 { font-size: 1.5rem; line-height: 1.2; letter-spacing: -.015em; min-width: 0; overflow-wrap: break-word; text-wrap: balance; }
+.text p { color: var(--soft); font-size: 1.0625rem; max-width: 36em; }
+.store { display: inline-block; margin-top: 18px; padding: 12px 22px; border-radius: 14px; background: var(--acc); color: #14161a; font-weight: 700; text-decoration: none; }
+.store:hover { filter: brightness(1.1); }
+.more { display: flex; flex-wrap: wrap; gap: 0 24px; margin-top: 8px; }
+.more a { padding: 10px 0; color: var(--ink); text-decoration: underline; text-decoration-color: var(--acc); text-underline-offset: 5px; }
+.more a:hover { color: var(--acc); }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; border-radius: 6px; }
+.store:focus-visible { border-radius: 14px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.store, .more a { position: relative; }
+footer { border-top: 1px solid var(--edge); padding: 24px 0 40px; color: var(--soft); font-size: .9375rem; }
+@media (min-width: 800px) {
+  .wrap { padding: 0 32px; }
+  header { padding: 72px 0 48px; }
+  .game { flex-direction: row; align-items: center; gap: 48px; padding-bottom: 72px; }
+  .text { flex: 1; min-width: 0; }
+  .shot { order: 0; width: 58%; flex: none; margin: 0; }
+  .game:nth-child(odd) .shot { order: -1; }
+  .name img { width: 64px; height: 64px; border-radius: 15px; }
+}
 </style></head>
 <body><div class="wrap">
-<h1>Afonso Quinaz</h1><p class="sub">Independent mobile games.</p>
-<div class="game"><img src="kickoff.png" alt="Kickoff Legends"><div><h2>Kickoff Legends</h2><p>A cartoon football career: train, get signed, play your moments, win trophies.</p>
-<a href="https://afonsoquinaz.github.io/kickofflegendspublic/">Website</a><a href="https://afonsoquinaz.github.io/kickofflegendspublic/support.html">Support</a><a href="https://afonsoquinaz.github.io/kickofflegendspublic/privacy.html">Privacy</a></div></div>
-<div class="game"><img src="deadgrid.png" alt="DEADGRID"><div><h2>DEADGRID</h2><p>Zombie arena survival shooter: 160 premium 3D skins, 28 real-world arenas, Duo co-op and Ranked duels.</p>
-<a href="https://apps.apple.com/app/id6790152649">App Store</a><a href="https://github.com/afonsoquinaz/deadgrid-game">Website</a><a href="https://github.com/afonsoquinaz/deadgrid-game#support">Support</a><a href="https://github.com/afonsoquinaz/deadgrid-game/blob/main/PRIVACY.md">Privacy</a></div></div>
+<header><h1>Afonso Quinaz</h1><p>Independent mobile games, out now on the App Store.</p></header>
+<main><ul class="games" role="list">
+<li class="game" style="--acc: #a6e34f">
+<div class="text">
+<div class="name"><img src="games/deadgrid-icon.jpg" alt="" width="64" height="64"><h2>DEADGRID: Zombie Shooter</h2></div>
+<p>Hold out against wave after wave of zombies. Climb the campaign alone, team up with a friend, or duel a real opponent in Ranked. No ads.</p>
+<a class="store" href="https://apps.apple.com/app/id6790152649">View on the App Store<span class="vh">: DEADGRID: Zombie Shooter</span></a>
+<div class="more"><a href="https://github.com/afonsoquinaz/deadgrid-game">Website<span class="vh"> for DEADGRID: Zombie Shooter</span></a><a href="https://github.com/afonsoquinaz/deadgrid-game#support">Support<span class="vh"> for DEADGRID: Zombie Shooter</span></a><a href="https://github.com/afonsoquinaz/deadgrid-game/blob/main/PRIVACY.md">Privacy<span class="vh"> for DEADGRID: Zombie Shooter</span></a></div>
+</div>
+<img class="shot" src="games/deadgrid-large.jpg" srcset="games/deadgrid-small.jpg 640w, games/deadgrid-large.jpg 1046w" sizes="(min-width: 1160px) 640px, (min-width: 800px) 56vw, 100vw" width="1046" height="654" fetchpriority="high" alt="Two survivors side by side in a grassy arena as zombies close in from every side.">
+</li>
+<li class="game" style="--acc: #7ddc7a">
+<div class="text">
+<div class="name"><img src="games/clean-the-map-icon.jpg" alt="" width="64" height="64"><h2>Clean The Map: City Cleanup</h2></div>
+<p>The biggest festival in the city’s history was last night, and you’re the one cleaning up. Start with your bare hands and work your way up to a Trash Tornado.</p>
+<a class="store" href="https://apps.apple.com/app/id6819344936">View on the App Store<span class="vh">: Clean The Map: City Cleanup</span></a>
+<div class="more"><a href="https://afonsoquinaz.github.io/CleanTheMapPublic/">Website<span class="vh"> for Clean The Map: City Cleanup</span></a><a href="https://afonsoquinaz.github.io/CleanTheMapPublic/support.html">Support<span class="vh"> for Clean The Map: City Cleanup</span></a><a href="https://afonsoquinaz.github.io/CleanTheMapPublic/privacy.html">Privacy<span class="vh"> for Clean The Map: City Cleanup</span></a></div>
+</div>
+<img class="shot" src="games/clean-the-map-large.jpg" srcset="games/clean-the-map-small.jpg 640w, games/clean-the-map-large.jpg 1200w" sizes="(min-width: 1160px) 640px, (min-width: 800px) 56vw, 100vw" width="1200" height="750" loading="lazy" alt="First-person view of a litter picker reaching over a festival field covered in rubbish.">
+</li>
+<li class="game" style="--acc: #ffc65c">
+<div class="text">
+<div class="name"><img src="games/sandcastle-icon.jpg" alt="" width="64" height="64"><h2>Protect the Sandcastle</h2></div>
+<p>Dig moats, pile up walls and keep your castle standing when the tide comes in. The water is simulated, so it finds every gap you leave.</p>
+<a class="store" href="https://apps.apple.com/app/id6818823823">View on the App Store<span class="vh">: Protect the Sandcastle</span></a>
+<div class="more"><a href="https://afonsoquinaz.github.io/protectthesandcastlepublic/">Website<span class="vh"> for Protect the Sandcastle</span></a><a href="https://afonsoquinaz.github.io/protectthesandcastlepublic/support.html">Support<span class="vh"> for Protect the Sandcastle</span></a><a href="https://afonsoquinaz.github.io/protectthesandcastlepublic/privacy.html">Privacy<span class="vh"> for Protect the Sandcastle</span></a></div>
+</div>
+<img class="shot" src="games/sandcastle-large.jpg" srcset="games/sandcastle-small.jpg 640w, games/sandcastle-large.jpg 1200w" sizes="(min-width: 1160px) 640px, (min-width: 800px) 56vw, 100vw" width="1200" height="750" loading="lazy" alt="A tall sandcastle with red flags on a beach at sunset, under the game’s title.">
+</li>
+<li class="game" style="--acc: #ff9d85">
+<div class="text">
+<div class="name"><img src="games/undead-ends-icon.jpg" alt="" width="64" height="64"><h2>Undead Ends: Zombie Puzzle</h2></div>
+<p>A calm route puzzle in the DEADGRID world. Place a few barricades so every zombie walks into a dead end before it reaches your house.</p>
+<a class="store" href="https://apps.apple.com/app/id6820686920">View on the App Store<span class="vh">: Undead Ends: Zombie Puzzle</span></a>
+<div class="more"><a href="https://afonsoquinaz.github.io/puzzle-public/">Website<span class="vh"> for Undead Ends: Zombie Puzzle</span></a><a href="https://afonsoquinaz.github.io/puzzle-public/support.html">Support<span class="vh"> for Undead Ends: Zombie Puzzle</span></a><a href="https://afonsoquinaz.github.io/puzzle-public/privacy.html">Privacy<span class="vh"> for Undead Ends: Zombie Puzzle</span></a></div>
+</div>
+<img class="shot" src="games/undead-ends-large.jpg" srcset="games/undead-ends-small.jpg 640w, games/undead-ends-large.jpg 1200w" sizes="(min-width: 1160px) 640px, (min-width: 800px) 56vw, 100vw" width="1200" height="750" loading="lazy" alt="A puzzle board seen from above: a giant zombie at the gate, barricades, and coloured lines showing each zombie’s route.">
+</li>
+<li class="game" style="--acc: #6fd3ff">
+<div class="text">
+<div class="name"><img src="games/kickoff-legends-icon.jpg" alt="" width="64" height="64"><h2>Kickoff Legends</h2></div>
+<p>Start at 17 as an academy trialist and write your own football story: train, get signed, and step in when the match is at your feet.</p>
+<a class="store" href="https://apps.apple.com/app/id6815732152">View on the App Store<span class="vh">: Kickoff Legends</span></a>
+<div class="more"><a href="https://afonsoquinaz.github.io/kickofflegendspublic/">Website<span class="vh"> for Kickoff Legends</span></a><a href="https://afonsoquinaz.github.io/kickofflegendspublic/support.html">Support<span class="vh"> for Kickoff Legends</span></a><a href="https://afonsoquinaz.github.io/kickofflegendspublic/privacy.html">Privacy<span class="vh"> for Kickoff Legends</span></a></div>
+</div>
+<img class="shot" src="games/kickoff-legends-large.jpg" srcset="games/kickoff-legends-small.jpg 640w, games/kickoff-legends-large.jpg 845w" sizes="(min-width: 1160px) 640px, (min-width: 800px) 56vw, 100vw" width="845" height="528" loading="lazy" alt="Two cartoon football teams walk out behind the referee in front of a full stadium.">
+</li>
+</ul></main>
 <footer>© 2026 Afonso Quinaz</footer>
 </div></body></html>
